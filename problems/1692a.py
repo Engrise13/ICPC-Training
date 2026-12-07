@@ -15,3 +15,5 @@ for case in cases:
         if int(a) < int(i):
             counter += 1
     print(counter)
+
+# solved
