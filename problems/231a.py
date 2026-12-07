@@ -1,20 +1,19 @@
 import sys
 
-num_lines = int(sys.stdin.readline())
-problem_view = []
-solved_problems = 0
 
-for i in range(num_lines):
-    problem_view.append(sys.stdin.readline().strip("\n"))
+def main() -> None:
+    num_lines = int(sys.stdin.readline())
+    solved_problems = 0
 
-for x in problem_view:
-    x_list = x.split(" ")
-    x_sum = 0
-    for x in x_list:
-        x_sum += int(x)
-    if x_sum >= 2:
-        solved_problems += 1
+    for i in range(num_lines):
+        votes = map(int, sys.stdin.readline().split())
+        if sum(votes) >= 2:
+            solved_problems += 1
 
-print(solved_problems)
+    print(solved_problems)
+
+
+if __name__ == "__main__":
+    main()
 
 # solved
