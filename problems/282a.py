@@ -1,19 +1,21 @@
 import sys
 
 
-def solve():
-    case_num = int(sys.stdin.readline().strip())
-    num = 0
-    for i in range(case_num):
-        operation = sys.stdin.readline().strip()
-        if operation in ("X++", "++X"):
-            num += 1
-        elif operation in ("X--", "--X"):
-            num -= 1
-    print(num)
+def main() -> None:
+    num_operations = int(sys.stdin.readline())
+    x = 0
+
+    for _ in range(num_operations):
+        operation = sys.stdin.readline()
+        if "+" in operation:
+            x += 1
+        else:
+            x -= 1
+
+    print(x)
 
 
 if __name__ == "__main__":
-    solve()
+    main()
 
 # solved
