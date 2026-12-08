@@ -1,4 +1,4 @@
-# ICPC Training
+# ICPC training
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="python" />
@@ -13,15 +13,15 @@ a collection of python solutions to codeforces problems for ICPC practice.
 requires python 3.11+ and uses only the standard library.
 
 ```bash
-python3 problems/4a.py
+python problems/4a.py
 ```
 
-enter `8` and press enter. the script prints `YES`.
+enter `8` to get `YES`.
 
 ## behavior
 
-- each solution runs on its own, reads input from stdin, and writes answers to stdout.
-- files in `problems/` are named after their codeforces problem IDs, such as `4a.py` for `4A`.
+- each solution runs independently, reads from STDIN, and writes to STDOUT.
+- files in `problems/` use lowercase codeforces problem IDs, such as `4a.py` for `4A`.
 
 ## solved problems
 
@@ -40,4 +40,4 @@ enter `8` and press enter. the script prints `YES`.
 | 10 | Bit++ | [282a.py](problems/282a.py) |
 | 11 | Football | [96a.py](problems/96a.py) |
 
-[mit license](LICENSE)
+[MIT license](LICENSE)
