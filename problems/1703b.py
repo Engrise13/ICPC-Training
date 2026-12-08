@@ -1,23 +1,15 @@
 import sys
 
-case_num = int(sys.stdin.readline())
-lengths = []
-strings = []
+def main() -> None:
+    num_cases = int(sys.stdin.readline())
 
-for i in range(case_num):
-    lengths.append(int(sys.stdin.readline()))
-    strings.append(sys.stdin.readline())
+    for _ in range(num_cases):
+        sys.stdin.readline()
+        solved = sys.stdin.readline().strip()
+        print(len(solved) + len(set(solved)))
 
-for string in strings:
-    counter = 0
-    all = list(string)
-    all.remove("\n")
-    unique = set(all)
-    for i in unique:
-        counter += 2
-        all.remove(i)
-    for i in all:
-        counter += 1
-    print(counter)
+
+if __name__ == "__main__":
+    main()
 
 # solved
