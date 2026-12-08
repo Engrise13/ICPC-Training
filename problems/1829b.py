@@ -1,23 +1,25 @@
 import sys
 
-case_num = int(sys.stdin.readline())
-lengths = []
-elems = []
 
-for i in range(case_num):
-    lengths.append(int(sys.stdin.readline()))
-    elems.append(sys.stdin.readline())
+def main() -> None:
+    num_cases = int(sys.stdin.readline())
 
-for elem in elems:
-    counter = 0
-    highest_counter = 0
-    for i in elem.split():
-        if int(i) == 0:
-            counter += 1
-        elif int(i) == 1:
-            highest_counter = max(counter, highest_counter)
-            counter = 0
-    highest_counter = max(counter, highest_counter)
-    print(highest_counter)
+    for _ in range(num_cases):
+        sys.stdin.readline()
+        current_streak = 0
+        longest_streak = 0
+
+        for value in map(int, sys.stdin.readline().split()):
+            if value == 0:
+                current_streak += 1
+                longest_streak = max(longest_streak, current_streak)
+            else:
+                current_streak = 0
+
+        print(longest_streak)
+
+
+if __name__ == "__main__":
+    main()
 
 # solved
