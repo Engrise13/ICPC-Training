@@ -1,5 +1,6 @@
 import sys
 
+
 def main() -> None:
     num_cases = int(sys.stdin.readline())
 
