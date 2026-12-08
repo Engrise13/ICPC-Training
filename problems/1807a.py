@@ -1,16 +1,18 @@
 import sys
 
-num_cases = sys.stdin.readline()
-cases = []
 
-for i in range(int(num_cases)):
-    cases.append(sys.stdin.readline())
+def main() -> None:
+    num_cases = int(sys.stdin.readline())
 
-for case in cases:
-    case_list = case.split()
-    if int(case_list[0]) + int(case_list[1]) == int(case_list[2]):
-        print("+")
-    elif int(case_list[0]) - int(case_list[1]) == int(case_list[2]):
-        print("-")
+    for _ in range(num_cases):
+        a, b, c = map(int, sys.stdin.readline().split())
+        if a + b == c:
+            print("+")
+        else:
+            print("-")
+
+
+if __name__ == "__main__":
+    main()
 
 # solved
