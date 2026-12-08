@@ -1,28 +1,23 @@
 import sys
 from collections import Counter
 
-case_num = sys.stdin.readline()  # case num
-results = []
 
+def main() -> None:
+    num_cases = int(sys.stdin.readline())
 
-def solve():
-    for i in range(int(case_num)):
-        sys.stdin.readline()  # length not needed
-        case_list = sys.stdin.readline().split()  # makes ["3", "5", "7"] from 3 5 7
-        stuff = 0
-        values = Counter(case_list)  # counts every occurrence
-        for key, value in values.items():
-            if value >= 3:
-                results.append(str(key))
-                stuff += 1
+    for _ in range(num_cases):
+        sys.stdin.readline()
+        counts = Counter(sys.stdin.readline().split())
+
+        for number, count in counts.items():
+            if count >= 3:
+                print(number)
                 break
-        if stuff == 0:
-            results.append("-1")
-
-    print("\n".join(results))
+        else:
+            print(-1)
 
 
 if __name__ == "__main__":
-    solve()
+    main()
 
 # solved
