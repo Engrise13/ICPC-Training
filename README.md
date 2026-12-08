@@ -1,4 +1,4 @@
-# icpc training
+# ICPC Training
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" alt="python" />
@@ -13,10 +13,10 @@ a collection of python solutions to codeforces problems for ICPC practice.
 requires python 3.11+ and uses only the standard library.
 
 ```bash
-printf '8\n' | python3 problems/4a.py
+python3 problems/4a.py
 ```
 
-this runs watermelon with the input `8` and prints `YES`.
+enter `8` and press enter. the script prints `YES`.
 
 ## behavior
 
