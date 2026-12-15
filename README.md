@@ -8,6 +8,12 @@
 
 a collection of python solutions to codeforces problems for ICPC practice.
 
+## motivation
+
+as a student, I use competitive programming practice to prepare for ICPC.
+
+this repository collects my Codeforces solutions so I can revisit earlier approaches and track progress between practice sessions.
+
 ## quick start
 
 requires python 3.11+ and uses only the standard library.
