@@ -1,19 +1,19 @@
 import sys
 
-num_cases = sys.stdin.readline()
-cases = []
 
-for i in range(int(num_cases)):
-    cases.append(sys.stdin.readline())
+def main() -> None:
+    num_cases = int(sys.stdin.readline())
 
-for case in cases:
-    distances = case.split()
-    a = distances[0]
-    distances.sort()
-    counter = 0
-    for i in distances:
-        if int(a) < int(i):
-            counter += 1
-    print(counter)
+    for _ in range(num_cases):
+        first_distance, *other_distances = map(int, sys.stdin.readline().split())
+        ahead = 0
+        for distance in other_distances:
+            if distance > first_distance:
+                ahead += 1
+        print(ahead)
+
+
+if __name__ == "__main__":
+    main()
 
 # solved
